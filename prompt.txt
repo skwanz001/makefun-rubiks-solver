@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Catatan: entry ini untuk bounty make.fun "Build the best Rubik's Cube solver, 6 December 2026" (slug: rubiks-cube-solver-01-run-20261206). Dibangun dengan skill implement + code-review, mengikuti RULES.txt kit sampai habis: main.ts di root, Node 22, JavaScript polos tanpa dependensi, jawaban 10 kubus dalam satu run 60 detik, deterministik (anggaran node tetap, bukan jam), dan repo di bawah 1 MiB.
